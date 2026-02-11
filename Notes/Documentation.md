@@ -15,6 +15,8 @@ Node Package Manager. By using this, we can install any softwares which run on n
 
 NPX - stands for Node Package Executor
 
+DOM - Document Object Model
+
 Command – 
 ****************************************************************************************************************************************************************
 ****************************************************************************************************************************************************************
@@ -107,4 +109,20 @@ Mandatory :
 >> 'test' and 'expect' are the functions which we need to import from '@playwright/test' Package
 
 Fixtures or Global Variables avialable in playwright - 'browser' and 'page'
+
+>> AWAIT is required only when a statement is returning a Promise OR statement is doing some action on the element.
+
+Built-in locators : 
+
+page.getByRole() to locate by explicit and implicit accessibility attributes. We use this buttons, checkboxes, headings, links, lists and tables
+page.getByText() to locate by text content. Use this for non interative elements. Where we can't perform any action on the element
+page.getByLabel() to locate a form control by associated label's text.
+page.getByPlaceholder() to locate an input without a label but having a placeholder.
+page.getByAltText() to locate an element, usually image, by its text alternative.
+page.getByTitle() to locate an element by its title attribute.
+
+page.getByTestId() to locate an element based on its data-testid attribute (other attributes can be configured).
+When to use ? => When text and role based locators are unstable or not suitable
+
+
 

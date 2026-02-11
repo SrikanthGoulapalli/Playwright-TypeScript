@@ -28,6 +28,9 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    testIdAttribute: 'data-pw' // We need to add this when 'data-testid' attribute (previously there) in UI is changed to 'data-pw' attribute by the developer.
+    //if you add the above the statement, you can search the element having 'data-pw' attribute with page.getByTestId()
+
   },
 
   /* Configure projects for major browsers */
