@@ -39,3 +39,14 @@ test("Verify playwright Locators - getByPlaceHolder", async({page}) => {
     await page.goto("https://demo.nopcommerce.com");
     await page.getByPlaceholder('Search store').fill('Apple');
 });
+
+test("Verify playwright locations - getByTitle", async() => {
+
+
+
+});
+
+test("Verify playwright locations - getByTestId", async() => {
+
+
+});

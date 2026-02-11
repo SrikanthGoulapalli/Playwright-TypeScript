@@ -117,10 +117,12 @@ Built-in locators :
 page.getByRole() to locate by explicit and implicit accessibility attributes. We use this buttons, checkboxes, headings, links, lists and tables
 page.getByText() to locate by text content. Use this for non interative elements. Where we can't perform any action on the element
 page.getByLabel() to locate a form control by associated label's text.
-page.getByPlaceholder() to locate an input by placeholder.
+page.getByPlaceholder() to locate an input without a label but having a placeholder.
 page.getByAltText() to locate an element, usually image, by its text alternative.
 page.getByTitle() to locate an element by its title attribute.
+
 page.getByTestId() to locate an element based on its data-testid attribute (other attributes can be configured).
+When to use ? => When text and role based locators are unstable or not suitable
 
 
 
